@@ -1,0 +1,7 @@
+{
+  "name": "Remix: AgriFlow: Smart Water \u0026 Irrigation Management",
+  "description": "A startup-grade decision support system for 1-hectare farms, featuring rainwater harvesting, irrigation scheduling, and water quality analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
